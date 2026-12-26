@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxiLiving — Handcrafted Furniture &amp; Home Interiors</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="furniture.css?v=6">
+</head>
+
+<body>
+  <header class="site-header">
+    <!-- TOP UTILITY BAR (Desktop) -->
+    <div class="utility-bar d-none d-lg-block">
+      <div class="site-container utility-bar__inner">
+        <ul class="utility-links">
+          <li><a href="#">Home Interiors</a></li>
+          <li><a href="#">Business Furniture</a></li>
+          <li><a href="#">Repair Services</a></li>
+        </ul>
+        <ul class="utility-links">
+          <li><a href="#studio"><i class="bi bi-geo-alt" aria-hidden="true"></i>Nearest Studio</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PRIMARY NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark primary-navbar" aria-label="Primary navigation">
+      <div class="site-container primary-navbar__inner">
+        <a class="navbar-brand" href="#">LuxiLiving</a>
+
+        <!-- Desktop Centered Search -->
+        <div class="header-search-wrap d-none d-lg-block">
+          <form class="header-search" role="search" action="#" method="get">
+            <input class="header-search__input" type="search" name="q"
+              placeholder="Search for sofas, beds, collections..." aria-label="Search furniture">
+            <button class="header-search__btn" type="submit" aria-label="Submit search">
+              <i class="bi bi-search" aria-hidden="true"></i>
+            </button>
+          </form>
+        </div>
+
+        <!-- Desktop Action Icons -->
+        <div class="header-actions d-none d-lg-flex">
+          <button class="icon-btn" type="button" aria-label="Account">
+            <i class="bi bi-person-circle" aria-hidden="true"></i>
+            <span class="icon-btn__label">Profile</span>
+          </button>
+          <button class="icon-btn" type="button" aria-label="Wishlist" id="desktopWishlistBtn">
+            <i class="bi bi-bag-heart" aria-hidden="true"></i>
+            <span class="icon-btn__label">Wishlist</span>
+            <span class="icon-btn__badge" data-wishlist-count hidden>0</span>
+          </button>
+          <button class="icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer"
+            aria-controls="cartDrawer" aria-label="Shopping cart">
+            <i class="bi bi-cart3" aria-hidden="true"></i>
+            <span class="icon-btn__label">Cart</span>
+            <span class="icon-btn__badge" data-cart-count hidden>0</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- SECONDARY CATEGORY MEGA-NAV (Desktop) -->
+    <nav class="category-nav d-none d-lg-block" aria-label="Furniture categories">
+      <div class="site-container category-nav__inner">
+        <ul class="category-nav__list">
+          <!-- 1. New Arrivals -->
+          <li class="category-nav__item">
+            <button class="category-nav__trigger" type="button" id="cat-btn-new-arrivals"
+              aria-expanded="false" aria-controls="menu-new-arrivals">
+              New Arrivals
+            </button>
+            <div class="mega-menu" id="menu-new-arrivals" aria-labelledby="cat-btn-new-arrivals">
+              <div class="mega-menu__layout mega-menu__layout--stacked">
+                <div class="mega-menu__columns">
+                  <div>
+                    <h3 class="mega-menu__heading">Oasis</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Explore Oasis</a></li>
+                      <li><a class="mega-menu__link" href="#">Full Collection</a></li>
+                      <li><a class="mega-menu__link" href="#">Sofa Collection</a></li>
+                      <li><a class="mega-menu__link" href="#">Living Room</a></li>
+                      <li><a class="mega-menu__link" href="#">Bedroom</a></li>
+                      <li><a class="mega-menu__link" href="#">Dining Room</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Terra</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Terra Collection</a></li>
+                      <li><a class="mega-menu__link" href="#">Living Room</a></li>
+                      <li><a class="mega-menu__link" href="#">Bedroom</a></li>
+                      <li><a class="mega-menu__link" href="#">Dining Room</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Astra</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Astra Collection</a></li>
+                      <li><a class="mega-menu__link" href="#">Living Room</a></li>
+                      <li><a class="mega-menu__link" href="#">Bedroom</a></li>
+                      <li><a class="mega-menu__link" href="#">Dining Room</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <a class="mega-menu__promo-card" href="#products">
+                  <img class="mega-menu__promo-img" src="images/new arraivalss.avif"
+                    alt="The New Astra Collection" width="1001" height="200">
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2. Sofas & Recliners -->
+          <li class="category-nav__item">
+            <button class="category-nav__trigger" type="button" id="cat-btn-sofas"
+              aria-expanded="false" aria-controls="menu-sofas">
+              Sofas &amp; Recliners
+            </button>
+            <div class="mega-menu" id="menu-sofas" aria-labelledby="cat-btn-sofas">
+              <div class="mega-menu__layout">
+                <div class="mega-menu__columns">
+                  <div>
+                    <h3 class="mega-menu__heading">Sofas</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#products">3-Seater Sofas</a></li>
+                      <li><a class="mega-menu__link" href="#products">L-Shaped Sectionals</a></li>
+                      <li><a class="mega-menu__link" href="#">Sofa Cum Beds</a></li>
+                      <li><a class="mega-menu__link" href="#">2-Seater Loveseats</a></li>
+                      <li><a class="mega-menu__link" href="#">Fabric Sofas</a></li>
+                      <li><a class="mega-menu__link" href="#">Leatherette Sofas</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Recliners</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">1-Seater Recliners</a></li>
+                      <li><a class="mega-menu__link" href="#">2-Seater Recliners</a></li>
+                      <li><a class="mega-menu__link" href="#">3-Seater Recliners</a></li>
+                      <li><a class="mega-menu__link" href="#">Motorized Recliners</a></li>
+                      <li><a class="mega-menu__link" href="#">Home Theatre Seating</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Collections</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#products">Oasis Series</a></li>
+                      <li><a class="mega-menu__link" href="#products">Terra Series</a></li>
+                      <li><a class="mega-menu__link" href="#products">Astra Series</a></li>
+                      <li><a class="mega-menu__link" href="#">Sofa Care &amp; Covers</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mega-menu__promos mega-menu__promos--2">
+                  <a class="mega-menu__promo-card" href="#products">
+                    <img class="mega-menu__promo-img" src="images/sofas&recliners2.avif"
+                      alt="Sofas starting from ₹11,499" width="800" height="800">
+                  </a>
+                  <a class="mega-menu__promo-card" href="#">
+                    <img class="mega-menu__promo-img" src="images/soffas&recliners.avif"
+                      alt="Recliners starting from ₹12,949" width="800" height="800">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 3. Living -->
+          <li class="category-nav__item">
+            <button class="category-nav__trigger" type="button" id="cat-btn-living"
+              aria-expanded="false" aria-controls="menu-living">
+              Living
+            </button>
+            <div class="mega-menu" id="menu-living" aria-labelledby="cat-btn-living">
+              <div class="mega-menu__layout">
+                <div class="mega-menu__columns">
+                  <div>
+                    <h3 class="mega-menu__heading">Seating</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Accent Chairs</a></li>
+                      <li><a class="mega-menu__link" href="#">Lounge Chairs</a></li>
+                      <li><a class="mega-menu__link" href="#">Ottomans &amp; Poufs</a></li>
+                      <li><a class="mega-menu__link" href="#">Benches</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Tables</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Coffee Tables</a></li>
+                      <li><a class="mega-menu__link" href="#">Side &amp; End Tables</a></li>
+                      <li><a class="mega-menu__link" href="#">Console Tables</a></li>
+                      <li><a class="mega-menu__link" href="#">Nesting Tables</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Living Storage</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">TV Units</a></li>
+                      <li><a class="mega-menu__link" href="#">Shoe Racks</a></li>
+                      <li><a class="mega-menu__link" href="#">Bookshelves</a></li>
+                      <li><a class="mega-menu__link" href="#">Display Cabinets</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mega-menu__promos mega-menu__promos--3">
+                  <a class="mega-menu__promo-card" href="#">
+                    <img class="mega-menu__promo-img" src="images/living1.avif"
+                      alt="Shoe racks starting from ₹2,799" width="525" height="600">
+                  </a>
+                  <a class="mega-menu__promo-card" href="#">
+                    <img class="mega-menu__promo-img" src="images/living2.avif"
+                      alt="Accent chairs starting from ₹4,472" width="525" height="600">
+                  </a>
+                  <a class="mega-menu__promo-card" href="#">
+                    <img class="mega-menu__promo-img" src="images/living3.avif"
+                      alt="Coffee tables starting from ₹6,999" width="525" height="600">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 4. Mattress -->
+          <li class="category-nav__item">
+            <button class="category-nav__trigger" type="button" id="cat-btn-mattress"
+              aria-expanded="false" aria-controls="menu-mattress">
+              Mattress
+            </button>
+            <div class="mega-menu" id="menu-mattress" aria-labelledby="cat-btn-mattress">
+              <div class="mega-menu__layout mega-menu__layout--wide-media">
+                <div class="mega-menu__columns mega-menu__columns--2">
+                  <div>
+                    <h3 class="mega-menu__heading">By Size</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">King Size</a></li>
+                      <li><a class="mega-menu__link" href="#">Queen Size</a></li>
+                      <li><a class="mega-menu__link" href="#">Double Bed</a></li>
+                      <li><a class="mega-menu__link" href="#">Single Bed</a></li>
+                      <li><a class="mega-menu__link" href="#">Custom Size</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">By Material</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Memory Foam</a></li>
+                      <li><a class="mega-menu__link" href="#">Orthopedic Foam</a></li>
+                      <li><a class="mega-menu__link" href="#">Pocket Spring</a></li>
+                      <li><a class="mega-menu__link" href="#">Natural Latex</a></li>
+                      <li><a class="mega-menu__link" href="#">Mattress Protectors</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <a class="mega-menu__promo-card" href="#">
+                  <img class="mega-menu__promo-img" src="images/mattress2.avif"
+                    alt="Mattresses starting from ₹2,699" width="887" height="340">
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 5. Bedroom -->
+          <li class="category-nav__item">
+            <button class="category-nav__trigger" type="button" id="cat-btn-bedroom"
+              aria-expanded="false" aria-controls="menu-bedroom">
+              Bedroom
+            </button>
+            <div class="mega-menu" id="menu-bedroom" aria-labelledby="cat-btn-bedroom">
+              <div class="mega-menu__layout">
+                <div class="mega-menu__columns">
+                  <div>
+                    <h3 class="mega-menu__heading">Beds</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">King Size Beds</a></li>
+                      <li><a class="mega-menu__link" href="#">Queen Size Beds</a></li>
+                      <li><a class="mega-menu__link" href="#">Single Beds</a></li>
+                      <li><a class="mega-menu__link" href="#">Hydraulic Storage Beds</a></li>
+                      <li><a class="mega-menu__link" href="#">Solid Wood Beds</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Wardrobes</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">2-Door Wardrobes</a></li>
+                      <li><a class="mega-menu__link" href="#">3-Door Wardrobes</a></li>
+                      <li><a class="mega-menu__link" href="#">Sliding Wardrobes</a></li>
+                      <li><a class="mega-menu__link" href="#">Mirrored Wardrobes</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Essentials</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Bedside Tables</a></li>
+                      <li><a class="mega-menu__link" href="#">Chest of Drawers</a></li>
+                      <li><a class="mega-menu__link" href="#">Dressing Tables</a></li>
+                      <li><a class="mega-menu__link" href="#">Bedroom Sets</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <a class="mega-menu__promo-card" href="#">
+                  <img class="mega-menu__promo-img" src="images/bedroom2.avif"
+                    alt="Beds starting from ₹6,999" width="495" height="315">
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 6. Dining & Kitchen -->
+          <li class="category-nav__item">
+            <button class="category-nav__trigger" type="button" id="cat-btn-dining"
+              aria-expanded="false" aria-controls="menu-dining">
+              Dining &amp; Kitchen
+            </button>
+            <div class="mega-menu" id="menu-dining" aria-labelledby="cat-btn-dining">
+              <div class="mega-menu__layout">
+                <div class="mega-menu__columns">
+                  <div>
+                    <h3 class="mega-menu__heading">Dining Sets</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">4-Seater Dining Sets</a></li>
+                      <li><a class="mega-menu__link" href="#">6-Seater Dining Sets</a></li>
+                      <li><a class="mega-menu__link" href="#">8-Seater Dining Sets</a></li>
+                      <li><a class="mega-menu__link" href="#">Dining Tables</a></li>
+                      <li><a class="mega-menu__link" href="#">Dining Chairs</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Storage</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Crockery Units</a></li>
+                      <li><a class="mega-menu__link" href="#">Kitchen Cabinets</a></li>
+                      <li><a class="mega-menu__link" href="#">Sideboards</a></li>
+                      <li><a class="mega-menu__link" href="#">Serving Trolleys</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Bar Furniture</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Bar Cabinets</a></li>
+                      <li><a class="mega-menu__link" href="#">Bar Stools</a></li>
+                      <li><a class="mega-menu__link" href="#">Wine Racks</a></li>
+                      <li><a class="mega-menu__link" href="#">Bar Sets</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mega-menu__promos mega-menu__promos--2">
+                  <a class="mega-menu__promo-card" href="#">
+                    <img class="mega-menu__promo-img" src="images/kitchen11.avif"
+                      alt="Crockery units starting from ₹15,120" width="800" height="800">
+                  </a>
+                  <a class="mega-menu__promo-card" href="#">
+                    <img class="mega-menu__promo-img" src="images/kitchen12.avif"
+                      alt="Dining sets starting from ₹17,862" width="800" height="800">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 7. Study & Office -->
+          <li class="category-nav__item">
+            <button class="category-nav__trigger" type="button" id="cat-btn-study"
+              aria-expanded="false" aria-controls="menu-study">
+              Study &amp; Office
+            </button>
+            <div class="mega-menu" id="menu-study" aria-labelledby="cat-btn-study">
+              <div class="mega-menu__layout mega-menu__layout--cols-only">
+                <div class="mega-menu__columns">
+                  <div>
+                    <h3 class="mega-menu__heading">Desks</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Study Tables</a></li>
+                      <li><a class="mega-menu__link" href="#">Computer Desks</a></li>
+                      <li><a class="mega-menu__link" href="#">Corner Desks</a></li>
+                      <li><a class="mega-menu__link" href="#">Standing Desks</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Seating</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Ergonomic Chairs</a></li>
+                      <li><a class="mega-menu__link" href="#">Executive Chairs</a></li>
+                      <li><a class="mega-menu__link" href="#">Study Chairs</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Organization</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Bookshelves</a></li>
+                      <li><a class="mega-menu__link" href="#">Wall Shelves</a></li>
+                      <li><a class="mega-menu__link" href="#">File Cabinets</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mega-menu__mini-promos">
+                  <a class="mega-menu__mini-card" href="#">
+                    <img src="images/study.avif" alt="Study tables" width="137" height="137">
+                    <span>Study Tables</span>
+                  </a>
+                  <a class="mega-menu__mini-card" href="#">
+                    <img src="images/bookshelves.avif" alt="Bookshelves" width="137" height="137">
+                    <span>Bookshelves</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 8. Lighting & Decor -->
+          <li class="category-nav__item">
+            <button class="category-nav__trigger" type="button" id="cat-btn-lighting"
+              aria-expanded="false" aria-controls="menu-lighting">
+              Lighting &amp; Decor
+            </button>
+            <div class="mega-menu" id="menu-lighting" aria-labelledby="cat-btn-lighting">
+              <div class="mega-menu__layout mega-menu__layout--cols-only">
+                <div class="mega-menu__columns">
+                  <div>
+                    <h3 class="mega-menu__heading">Lighting</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Table Lamps</a></li>
+                      <li><a class="mega-menu__link" href="#">Floor Lamps</a></li>
+                      <li><a class="mega-menu__link" href="#">Pendant Lights</a></li>
+                      <li><a class="mega-menu__link" href="#">Wall Sconces</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Wall Decor</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Wall Mirrors</a></li>
+                      <li><a class="mega-menu__link" href="#">Wall Art &amp; Frames</a></li>
+                      <li><a class="mega-menu__link" href="#">Wall Clocks</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Accents</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Rugs &amp; Carpets</a></li>
+                      <li><a class="mega-menu__link" href="#">Planters &amp; Vases</a></li>
+                      <li><a class="mega-menu__link" href="#">Cushion Covers</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mega-menu__mini-promos">
+                  <a class="mega-menu__mini-card" href="#">
+                    <img src="images/light.avif" alt="Table lamps and lighting" width="138" height="137">
+                    <span>Table Lamps</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 9. Storage -->
+          <li class="category-nav__item">
+            <button class="category-nav__trigger" type="button" id="cat-btn-storage"
+              aria-expanded="false" aria-controls="menu-storage">
+              Storage
+            </button>
+            <div class="mega-menu" id="menu-storage" aria-labelledby="cat-btn-storage">
+              <div class="mega-menu__layout mega-menu__layout--cols-only">
+                <div class="mega-menu__columns">
+                  <div>
+                    <h3 class="mega-menu__heading">Living &amp; Media</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">TV Units</a></li>
+                      <li><a class="mega-menu__link" href="#">Wall Shelves</a></li>
+                      <li><a class="mega-menu__link" href="#">Bookshelves</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Entryway &amp; Dining</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Shoe Racks</a></li>
+                      <li><a class="mega-menu__link" href="#">Bar Cabinets</a></li>
+                      <li><a class="mega-menu__link" href="#">Sideboards</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mega-menu__heading">Bedroom</h3>
+                    <ul class="mega-menu__links">
+                      <li><a class="mega-menu__link" href="#">Wardrobes</a></li>
+                      <li><a class="mega-menu__link" href="#">Chest of Drawers</a></li>
+                      <li><a class="mega-menu__link" href="#">Storage Trunk Beds</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mega-menu__mini-promos">
+                  <a class="mega-menu__mini-card" href="#">
+                    <img src="images/tv.avif" alt="TV units" width="138" height="137">
+                    <span>TV Units</span>
+                  </a>
+                  <a class="mega-menu__mini-card" href="#">
+                    <img src="images/wardrobes.avif" alt="Wardrobes" width="137" height="137">
+                    <span>Wardrobes</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MOBILE OFFCANVAS NAVIGATION -->
+  <div class="offcanvas offcanvas-end mobile-menu d-lg-none" tabindex="-1" id="mobileMenu"
+    aria-labelledby="mobileMenuLabel" data-bs-theme="dark">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title" id="mobileMenuLabel">LuxiLiving</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+    </div>
+
+    <div class="offcanvas-body">
+      <form class="header-search" role="search" action="#" method="get">
+        <input class="header-search__input" type="search" name="q"
+          placeholder="Search for sofas, beds, collections..." aria-label="Search furniture">
+        <button class="header-search__btn" type="submit" aria-label="Submit search">
+          <i class="bi bi-search" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <div class="mobile-actions">
+        <a class="mobile-action-btn" href="#">
+          <i class="bi bi-person-circle" aria-hidden="true"></i>
+          <span>Profile</span>
+        </a>
+        <a class="mobile-action-btn" href="#">
+          <i class="bi bi-bag-heart" aria-hidden="true"></i>
+          <span>Wishlist</span>
+          <span class="icon-btn__badge" data-wishlist-count hidden>0</span>
+        </a>
+        <button class="mobile-action-btn" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#cartDrawer" aria-controls="cartDrawer">
+          <i class="bi bi-cart3" aria-hidden="true"></i>
+          <span>Cart</span>
+          <span class="icon-btn__badge" data-cart-count hidden>0</span>
+        </button>
+      </div>
+
+      <div>
+        <p class="mobile-section-label">Services &amp; Info</p>
+        <ul class="mobile-service-list">
+          <li><a href="#">Home Interiors <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="#">Business Furniture <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="#">Repair Services <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="#studio">Nearest Studio <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="mobile-section-label">Shop by Category</p>
+        <div class="accordion accordion-flush mobile-accordion" id="mobileCategories">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mcat-new-arrivals" aria-expanded="false" aria-controls="mcat-new-arrivals">
+                New Arrivals
+              </button>
+            </h3>
+            <div id="mcat-new-arrivals" class="accordion-collapse collapse" data-bs-parent="#mobileCategories">
+              <div class="accordion-body">
+                <ul class="mobile-sublinks">
+                  <li><a href="#products">Oasis Collection</a></li>
+                  <li><a href="#products">Terra Collection</a></li>
+                  <li><a href="#products">Astra Collection</a></li>
+                  <li><a href="#">Living Room</a></li>
+                  <li><a href="#">Bedroom</a></li>
+                  <li><a href="#">Dining Room</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mcat-sofas" aria-expanded="false" aria-controls="mcat-sofas">
+                Sofas &amp; Recliners
+              </button>
+            </h3>
+            <div id="mcat-sofas" class="accordion-collapse collapse" data-bs-parent="#mobileCategories">
+              <div class="accordion-body">
+                <ul class="mobile-sublinks">
+                  <li><a href="#products">3-Seater Sofas</a></li>
+                  <li><a href="#products">L-Shaped Sectionals</a></li>
+                  <li><a href="#">Sofa Cum Beds</a></li>
+                  <li><a href="#">1-Seater Recliners</a></li>
+                  <li><a href="#">Motorized Recliners</a></li>
+                  <li><a href="#">Loveseats</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mcat-living" aria-expanded="false" aria-controls="mcat-living">
+                Living
+              </button>
+            </h3>
+            <div id="mcat-living" class="accordion-collapse collapse" data-bs-parent="#mobileCategories">
+              <div class="accordion-body">
+                <ul class="mobile-sublinks">
+                  <li><a href="#">Accent Chairs</a></li>
+                  <li><a href="#">Lounge Chairs</a></li>
+                  <li><a href="#">Coffee Tables</a></li>
+                  <li><a href="#">TV Units</a></li>
+                  <li><a href="#">Shoe Racks</a></li>
+                  <li><a href="#">Bookshelves</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mcat-mattress" aria-expanded="false" aria-controls="mcat-mattress">
+                Mattress
+              </button>
+            </h3>
+            <div id="mcat-mattress" class="accordion-collapse collapse" data-bs-parent="#mobileCategories">
+              <div class="accordion-body">
+                <ul class="mobile-sublinks">
+                  <li><a href="#">King Size</a></li>
+                  <li><a href="#">Queen Size</a></li>
+                  <li><a href="#">Single Bed</a></li>
+                  <li><a href="#">Memory Foam</a></li>
+                  <li><a href="#">Orthopedic Foam</a></li>
+                  <li><a href="#">Natural Latex</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mcat-bedroom" aria-expanded="false" aria-controls="mcat-bedroom">
+                Bedroom
+              </button>
+            </h3>
+            <div id="mcat-bedroom" class="accordion-collapse collapse" data-bs-parent="#mobileCategories">
+              <div class="accordion-body">
+                <ul class="mobile-sublinks">
+                  <li><a href="#">King Size Beds</a></li>
+                  <li><a href="#">Queen Size Beds</a></li>
+                  <li><a href="#">Wardrobes</a></li>
+                  <li><a href="#">Bedside Tables</a></li>
+                  <li><a href="#">Chest of Drawers</a></li>
+                  <li><a href="#">Dressing Tables</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mcat-dining" aria-expanded="false" aria-controls="mcat-dining">
+                Dining &amp; Kitchen
+              </button>
+            </h3>
+            <div id="mcat-dining" class="accordion-collapse collapse" data-bs-parent="#mobileCategories">
+              <div class="accordion-body">
+                <ul class="mobile-sublinks">
+                  <li><a href="#">4-Seater Dining Sets</a></li>
+                  <li><a href="#">6-Seater Dining Sets</a></li>
+                  <li><a href="#">Crockery Units</a></li>
+                  <li><a href="#">Bar Cabinets</a></li>
+                  <li><a href="#">Bar Stools</a></li>
+                  <li><a href="#">Sideboards</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mcat-study" aria-expanded="false" aria-controls="mcat-study">
+                Study &amp; Office
+              </button>
+            </h3>
+            <div id="mcat-study" class="accordion-collapse collapse" data-bs-parent="#mobileCategories">
+              <div class="accordion-body">
+                <ul class="mobile-sublinks">
+                  <li><a href="#">Study Tables</a></li>
+                  <li><a href="#">Computer Desks</a></li>
+                  <li><a href="#">Ergonomic Chairs</a></li>
+                  <li><a href="#">Bookshelves</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mcat-lighting" aria-expanded="false" aria-controls="mcat-lighting">
+                Lighting &amp; Decor
+              </button>
+            </h3>
+            <div id="mcat-lighting" class="accordion-collapse collapse" data-bs-parent="#mobileCategories">
+              <div class="accordion-body">
+                <ul class="mobile-sublinks">
+                  <li><a href="#">Table Lamps</a></li>
+                  <li><a href="#">Floor Lamps</a></li>
+                  <li><a href="#">Wall Mirrors</a></li>
+                  <li><a href="#">Rugs &amp; Carpets</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mcat-storage" aria-expanded="false" aria-controls="mcat-storage">
+                Storage
+              </button>
+            </h3>
+            <div id="mcat-storage" class="accordion-collapse collapse" data-bs-parent="#mobileCategories">
+              <div class="accordion-body">
+                <ul class="mobile-sublinks">
+                  <li><a href="#">TV Units</a></li>
+                  <li><a href="#">Wardrobes</a></li>
+                  <li><a href="#">Shoe Racks</a></li>
+                  <li><a href="#">Bar Cabinets</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <!-- HERO BANNER & QUICK OFFER CHIPS -->
+    <section class="hero-section" aria-label="Featured promotion">
+      <div class="site-container">
+        <a class="hero-banner" href="#products">
+          <img class="hero-banner__img" src="images/banner1.avif"
+            alt="FullHouse Fiesta — up to 70% off, sale is live" width="1440" height="400">
+        </a>
+
+        <div class="offer-strip" role="list" aria-label="Featured offers">
+          <a class="offer-strip__item" href="#products" role="listitem">
+            <strong class="offer-strip__title">Up to 70% Off</strong>
+            <span class="offer-strip__meta">FullHouse Fiesta deals</span>
+          </a>
+          <a class="offer-strip__item" href="#products" role="listitem">
+            <strong class="offer-strip__title">Bestselling Sofas</strong>
+            <span class="offer-strip__meta">Curated 3-piece edit</span>
+          </a>
+          <a class="offer-strip__item" href="#studio" role="listitem">
+            <strong class="offer-strip__title">0% No-Cost EMI</strong>
+            <span class="offer-strip__meta">Plans above &#8377;5,000</span>
+          </a>
+          <a class="offer-strip__item" href="#studio" role="listitem">
+            <strong class="offer-strip__title">Free Design Consult</strong>
+            <span class="offer-strip__meta">Tailored room planning</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP BY CATEGORY -->
+    <section class="categories-section" id="categories" aria-labelledby="categories-heading">
+      <div class="site-container">
+        <div class="section-header">
+          <span class="section-eyebrow">Browse the Catalog</span>
+          <h1 class="section-title" id="categories-heading">Shop by Category</h1>
+          <hr class="section-divider">
+        </div>
+
+        <div class="category-grid">
+          <a class="category-card" href="#products">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/new arraivals.avif" alt="New Arrivals" width="136" height="137">
+            </div>
+            <span class="category-card__title">New Arrivals</span>
+          </a>
+
+          <a class="category-card" href="#products">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/sofa.avif" alt="Sofas" width="136" height="138">
+            </div>
+            <span class="category-card__title">Sofas</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/beds.avif" alt="Beds" width="136" height="138">
+            </div>
+            <span class="category-card__title">Beds</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/cofee table.avif" alt="Coffee Tables" width="137" height="137">
+            </div>
+            <span class="category-card__title">Coffee Tables</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/recliners.avif" alt="Recliners" width="137" height="137">
+            </div>
+            <span class="category-card__title">Recliners</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/mattress.avif" alt="Mattress" width="137" height="137">
+            </div>
+            <span class="category-card__title">Mattress</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/longe chair.avif" alt="Lounge Chair" width="137" height="137">
+            </div>
+            <span class="category-card__title">Lounge Chair</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/cum-bed.avif" alt="Sofa Cum Beds" width="136" height="137">
+            </div>
+            <span class="category-card__title">Sofa Cum Beds</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/tv.avif" alt="TV Units" width="138" height="137" loading="lazy">
+            </div>
+            <span class="category-card__title">TV Units</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/wardrobes.avif" alt="Wardrobes" width="137" height="137"
+                loading="lazy">
+            </div>
+            <span class="category-card__title">Wardrobes</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/study.avif" alt="Study" width="137" height="137" loading="lazy">
+            </div>
+            <span class="category-card__title">Study</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/shoe rack.avif" alt="Shoe Racks" width="137" height="137"
+                loading="lazy">
+            </div>
+            <span class="category-card__title">Shoe Racks</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/bar cabinets.avif" alt="Bar Cabinets" width="137" height="137"
+                loading="lazy">
+            </div>
+            <span class="category-card__title">Bar Cabinets</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/dining table.avif" alt="Dining Table Sets" width="137" height="139"
+                loading="lazy">
+            </div>
+            <span class="category-card__title">Dining Table Sets</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/light.avif" alt="Lights" width="138" height="137" loading="lazy">
+            </div>
+            <span class="category-card__title">Lights</span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__media">
+              <img class="category-card__img" src="images/bookshelves.avif" alt="Bookshelves" width="137" height="137"
+                loading="lazy">
+            </div>
+            <span class="category-card__title">Bookshelves</span>
+          </a>
+        </div>
+        <p class="search-empty" id="categoriesEmpty" hidden>No matching categories found.</p>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS (3 Handpicked Pieces) -->
+    <section class="products-section" id="products" aria-labelledby="products-heading">
+      <div class="site-container">
+        <div class="section-header">
+          <span class="section-eyebrow">Curated for Your Home</span>
+          <h2 class="section-title" id="products-heading">Bestsellers &amp; Featured Picks</h2>
+          <hr class="section-divider">
+          <p class="section-subtitle">Three signature pieces crafted with solid wood frames, tailored upholstery, and lasting comfort.</p>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card" data-product-id="astra-sectional-sofa"
+            data-product-name="Astra L-Shaped Sectional Sofa" data-product-price="42999"
+            data-product-img="images/sofa2.jpg">
+            <div class="product-card__media product-card__media--contain">
+              <span class="product-card__badge">Bestseller</span>
+              <button class="product-card__wishlist" type="button"
+                aria-label="Save Astra L-Shaped Sectional Sofa to wishlist" aria-pressed="false"
+                data-wishlist-id="astra-sectional-sofa">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img class="product-card__img product-card__img--sofa" src="images/sofa2.jpg"
+                alt="Astra L-Shaped Sectional Sofa in charcoal leatherette" width="5166" height="3366"
+                loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta">
+                <span class="product-card__category">Astra Collection</span>
+                <span class="product-card__rating">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i> 4.8 (124)
+                </span>
+              </div>
+              <h3 class="product-card__title">Astra L-Shaped Sectional Sofa</h3>
+              <p class="product-card__desc">Charcoal leatherette sectional with adjustable headrests and sleek chrome legs.</p>
+              <p class="product-card__emi">EMI from <strong>&#8377;3,583/mo</strong> at 0% interest</p>
+              <div class="product-card__footer">
+                <div class="product-card__pricing">
+                  <span class="product-card__price">&#8377;42,999</span>
+                  <span class="product-card__mrp">&#8377;54,999</span>
+                  <span class="product-card__discount">22% off</span>
+                </div>
+                <button class="btn-add-cart" type="button" data-add-to-cart="astra-sectional-sofa">
+                  <i class="bi bi-cart-plus" aria-hidden="true"></i>
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="oasis-oak-daybed"
+            data-product-name="Oasis Solid Oak Daybed Sofa" data-product-price="28499"
+            data-product-img="images/backfurnitue (1).jpg">
+            <div class="product-card__media">
+              <span class="product-card__badge product-card__badge--accent">New Arrival</span>
+              <button class="product-card__wishlist" type="button"
+                aria-label="Save Oasis Solid Oak Daybed Sofa to wishlist" aria-pressed="false"
+                data-wishlist-id="oasis-oak-daybed">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img class="product-card__img product-card__img--daybed" src="images/backfurnitue (1).jpg"
+                alt="Oasis Solid Oak Daybed Sofa with ivory linen cushions" width="3648" height="5472"
+                loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta">
+                <span class="product-card__category">Oasis Collection</span>
+                <span class="product-card__rating">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i> 4.7 (86)
+                </span>
+              </div>
+              <h3 class="product-card__title">Oasis Solid Oak Daybed Sofa</h3>
+              <p class="product-card__desc">Natural solid oak frame paired with plush, removable ivory linen cushions.</p>
+              <p class="product-card__emi">EMI from <strong>&#8377;2,375/mo</strong> at 0% interest</p>
+              <div class="product-card__footer">
+                <div class="product-card__pricing">
+                  <span class="product-card__price">&#8377;28,499</span>
+                  <span class="product-card__mrp">&#8377;34,999</span>
+                  <span class="product-card__discount">19% off</span>
+                </div>
+                <button class="btn-add-cart" type="button" data-add-to-cart="oasis-oak-daybed">
+                  <i class="bi bi-cart-plus" aria-hidden="true"></i>
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="terra-modular-sofa"
+            data-product-name="Terra Modular Lounge Sofa" data-product-price="34999"
+            data-product-img="images/backfurnitue (2).jpg">
+            <div class="product-card__media">
+              <span class="product-card__badge product-card__badge--gold">Deal Zone</span>
+              <button class="product-card__wishlist" type="button"
+                aria-label="Save Terra Modular Lounge Sofa to wishlist" aria-pressed="false"
+                data-wishlist-id="terra-modular-sofa">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img class="product-card__img product-card__img--modular" src="images/backfurnitue (2).jpg"
+                alt="Terra Modular Lounge Sofa in crisp white performance fabric" width="4024" height="6048"
+                loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta">
+                <span class="product-card__category">Terra Collection</span>
+                <span class="product-card__rating">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i> 4.9 (64)
+                </span>
+              </div>
+              <h3 class="product-card__title">Terra Modular Lounge Sofa</h3>
+              <p class="product-card__desc">Low-profile white modular seating built on a matte steel base for airy interiors.</p>
+              <p class="product-card__emi">EMI from <strong>&#8377;2,917/mo</strong> at 0% interest</p>
+              <div class="product-card__footer">
+                <div class="product-card__pricing">
+                  <span class="product-card__price">&#8377;34,999</span>
+                  <span class="product-card__mrp">&#8377;43,999</span>
+                  <span class="product-card__discount">20% off</span>
+                </div>
+                <button class="btn-add-cart" type="button" data-add-to-cart="terra-modular-sofa">
+                  <i class="bi bi-cart-plus" aria-hidden="true"></i>
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="search-empty" id="productsEmpty" hidden>No matching featured products found.</p>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS PROMO STRIP -->
+    <section class="highlights-section" aria-label="Store highlights">
+      <div class="site-container">
+        <div class="highlights-grid">
+          <a class="highlight-card" href="#products">
+            <img class="highlight-card__img" src="images/newarraivals1.avif" alt="Best sellers" width="300" height="250"
+              loading="lazy">
+          </a>
+          <a class="highlight-card" href="#categories">
+            <img class="highlight-card__img" src="images/newarraivals2.avif" alt="All furniture on sale" width="300"
+              height="250" loading="lazy">
+          </a>
+          <a class="highlight-card" href="#categories">
+            <img class="highlight-card__img" src="images/newarraivals3.avif" alt="All decor on sale" width="300" height="250"
+              loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE PROPOSITIONS -->
+    <section class="perks-section" aria-label="Why shop with LuxiLiving">
+      <div class="site-container">
+        <div class="perks-grid">
+          <div class="perk-item">
+            <span class="perk-item__icon" aria-hidden="true"><i class="bi bi-truck"></i></span>
+            <div>
+              <h3 class="perk-item__title">Free Delivery</h3>
+              <p class="perk-item__desc">Complimentary doorstep delivery &amp; assembly</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <span class="perk-item__icon" aria-hidden="true"><i class="bi bi-shield-check"></i></span>
+            <div>
+              <h3 class="perk-item__title">5-Year Warranty</h3>
+              <p class="perk-item__desc">Built to last with solid frame coverage</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <span class="perk-item__icon" aria-hidden="true"><i class="bi bi-arrow-repeat"></i></span>
+            <div>
+              <h3 class="perk-item__title">30-Day Returns</h3>
+              <p class="perk-item__desc">Simple, hassle-free pickup &amp; exchange</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <span class="perk-item__icon" aria-hidden="true"><i class="bi bi-credit-card"></i></span>
+            <div>
+              <h3 class="perk-item__title">No-Cost EMI</h3>
+              <p class="perk-item__desc">Flexible monthly plans above &#8377;5,000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE STUDIO & CONSULTATION CTA -->
+    <section class="studio-section" id="studio" aria-labelledby="studio-heading">
+      <div class="site-container">
+        <div class="studio-banner">
+          <div class="studio-banner__content">
+            <span class="studio-banner__eyebrow">Experience Studios</span>
+            <h2 class="studio-banner__title" id="studio-heading">See Our Craftsmanship Up Close</h2>
+            <p class="studio-banner__desc">Visit a LuxiLiving studio to explore fabrics, wood finishes, and modular layouts — or book a complimentary home interior consultation.</p>
+          </div>
+          <div class="studio-banner__actions">
+            <button class="btn-studio-primary" type="button" id="bookConsultBtn">
+              <i class="bi bi-calendar-check" aria-hidden="true"></i>
+              Book Free Consult
+            </button>
+            <a class="btn-studio-ghost" href="#categories">
+              Explore Catalog
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CART OFFCANVAS DRAWER -->
+  <div class="offcanvas offcanvas-end cart-drawer" tabindex="-1" id="cartDrawer"
+    aria-labelledby="cartDrawerLabel">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title" id="cartDrawerLabel">Your Cart</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="cart-items" id="cartItemsList"></ul>
+      <div class="cart-empty" id="cartEmptyState">
+        <i class="bi bi-cart3" aria-hidden="true"></i>
+        <p>Your cart is currently empty.</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" hidden>
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">&#8377;0</span>
+      </div>
+      <button class="btn-checkout" type="button" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- STATUS TOAST -->
+  <div class="toast-notice" id="toastNotice" role="status" aria-live="polite"></div>
+
+  <!-- MULTI-COLUMN FOOTER -->
+  <footer class="site-footer">
+    <div class="site-container">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-brand" href="#">LuxiLiving</a>
+          <p class="footer-tagline">Warm, thoughtfully crafted furniture and interiors designed for modern living.</p>
+          <div class="footer-socials" aria-label="Social media">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest" aria-hidden="true"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Company</h3>
+          <ul class="footer-links">
+            <li><a href="#">About LuxiLiving</a></li>
+            <li><a href="#">Home Interiors</a></li>
+            <li><a href="#">Business Furniture</a></li>
+            <li><a href="#">Repair Services</a></li>
+            <li><a href="#studio">Experience Studios</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Customer Support</h3>
+          <ul class="footer-links">
+            <li><a href="#">Track Your Order</a></li>
+            <li><a href="#">Shipping &amp; Delivery</a></li>
+            <li><a href="#">Returns &amp; Warranty</a></li>
+            <li><a href="#">No-Cost EMI Options</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Stay in the Loop</h3>
+          <p class="newsletter-desc">Receive early access to new collections, studio events, and seasonal offers.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" name="email" placeholder="Enter your email" aria-label="Email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">&copy; 2026 LuxiLiving. All rights reserved.</p>
+        <ul class="footer-legal">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="furniture.js?v=3"></script>
+</body>
+
+</html>
